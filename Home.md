@@ -1,0 +1,2 @@
+#Overview#
+**x-Bench** is a small benchmark suite designed to evaluate computer performance under typical everyday-use stress, targeting an audience of computer scientists. It encompasses several kinds of applications, such as video playback, file copying and retrieving, program compiling, cryptography, etc.
